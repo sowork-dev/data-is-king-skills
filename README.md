@@ -3,8 +3,11 @@
 數據為王 skill 庫。每次分析沉澱成一個 skill，成員下載後丟給自己的 AI，自己跑、自己研究原因、自己拿去運用。
 
 ## Skill 清單
+
 - data-is-king-daily：社團每日內容工作流程。從訂閱電子報挑題，做成工具讓成員自己跑。
 - short-drama-ranking：短劇每週排行榜。人人都能做出短劇排行榜，研究爆款共通點。
+- region-search-preference-map：地區搜尋偏好地圖。輸入國家別和監測品牌，用 Google Trends 做出每個地區最常搜尋的品牌地圖，研究為什麼、拿去運用。
 
 ## 怎麼用
+
 進資料夾下載 SKILL.md，丟給你的 AI（Muse、ChatGPT、Claude 都可以），照裡面的指令說一句就會自己跑。
