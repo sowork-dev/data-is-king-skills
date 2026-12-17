@@ -7,6 +7,7 @@
 - data-is-king-daily：社團每日內容工作流程。從訂閱電子報挑題，做成工具讓成員自己跑。
 - short-drama-ranking：短劇每週排行榜。人人都能做出短劇排行榜，研究爆款共通點。
 - region-search-preference-map：地區搜尋偏好地圖。輸入國家別和監測品牌，用 Google Trends 做出每個地區最常搜尋的品牌地圖，研究為什麼、拿去運用。
+- ai-slide-checkup：AI 簡報健檢（雙版本檢查）。先判斷簡報適合現場報告還是寄送閱讀，標出 AI 預設味與數字／圖表問題，需要時生成一頁摘要寄送版。
 
 ## 怎麼用
 
