@@ -9,6 +9,7 @@
 - region-search-preference-map：地區搜尋偏好地圖。輸入國家別和監測品牌，用 Google Trends 做出每個地區最常搜尋的品牌地圖，研究為什麼、拿去運用。
 - ai-slide-checkup：AI 簡報健檢（雙版本檢查）。先判斷簡報適合現場報告還是寄送閱讀，標出 AI 預設味與數字／圖表問題，需要時生成一頁摘要寄送版。
 - content-freshness-checkup：內容新鮮度健檢。輸入文章清單（標題、更新日期、類型），依半衰期（AI 90 天、工具 180 天、教學 365 天、常青 1095 天）算新鮮度分數，紅色（<30 分）先更新。
+- [ad-creative-wall-checkup](ad-creative-wall-checkup/) — 廣告素材牆重複健檢，本機找完全/近重複
 
 ## 怎麼用
 
