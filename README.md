@@ -10,6 +10,7 @@
 - ai-slide-checkup：AI 簡報健檢（雙版本檢查）。先判斷簡報適合現場報告還是寄送閱讀，標出 AI 預設味與數字／圖表問題，需要時生成一頁摘要寄送版。
 - content-freshness-checkup：內容新鮮度健檢。輸入文章清單（標題、更新日期、類型），依半衰期（AI 90 天、工具 180 天、教學 365 天、常青 1095 天）算新鮮度分數，紅色（<30 分）先更新。
 - [ad-creative-wall-checkup](ad-creative-wall-checkup/) — 廣告素材牆重複健檢，本機找完全/近重複
+- [audience-mismatch-checkup](audience-mismatch-checkup/) — 客群錯位健檢。輸入產品與現在主打客群，把付錢的人、使用的人、在社群分享的人分開，找出你正在對錯的人說話，並產出新受眾假設與驗證方法。
 
 ## 怎麼用
 
