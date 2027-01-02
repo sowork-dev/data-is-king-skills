@@ -15,6 +15,7 @@
 - [substitution-crossover](substitution-crossover/) — 替代品交叉點健檢。找出替代品超車年份、價差與換手原因。
 - [ai-citation-gap](ai-citation-gap/SKILL.md) — AI 引用缺口健檢。檢查官網缺哪幾種 AI 會引用的頁（比較頁、替代品頁、價格頁、說明指南、最佳清單頁），排出先寫哪一頁。
 - [ai-intervention-checkup](ai-intervention-checkup) — AI 出手次數健檢：算每件成品平均要你出手幫幾次、零出手比例、最常卡在哪一步。
+- [注意力重排健檢](attention-rerank-checkup/)
 
 ## 怎麼用
 
